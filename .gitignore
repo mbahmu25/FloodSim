@@ -1,1 +1,4 @@
 /GPU
+/result/*
+node_modules
+main
